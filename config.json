@@ -1,0 +1,13 @@
+{
+  "_help": "roles = what you type into each site's search box (same for ALL companies), e.g. \"Data Analyst\" or [\"DA\", \"Data Engineer\"]; whatever the site returns is saved, no extra title matching. Empty [] = no search, all jobs. last_n_days = only jobs posted in the last N days (HCLTech and Zoho show no posting date, so it only sets their page count). pages_per_7_days = result pages read per 7 days: 7 days = 10 pages, 14 days = 20 pages (used for HCLTech, IBM and Infosys). In 'companies', set enabled to false to skip one.",
+  "roles": ["Software Engineer"],
+  "last_n_days": 3,
+  "pages_per_7_days": 10,
+  "companies": {
+    "infosys": { "enabled": true, "headless": false },
+    "hcl":     { "enabled": true, "headless": false },
+    "ibm":     { "enabled": true, "headless": true },
+    "wipro":   { "enabled": true, "headless": true },
+    "zoho":    { "enabled": true, "headless": true }
+  }
+}

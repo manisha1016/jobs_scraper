@@ -1,0 +1,5 @@
+pandas
+openpyxl
+playwright
+plotly
+streamlit
